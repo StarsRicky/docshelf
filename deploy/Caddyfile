@@ -1,0 +1,26 @@
+{$CORS_ORIGIN} {
+	encode zstd gzip
+	header {
+		X-Frame-Options DENY
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	handle /api/* {
+		reverse_proxy backend:{$PORT:3000}
+	}
+
+	handle {
+		root * /srv
+		header Content-Security-Policy "default-src 'self'; img-src 'self' https:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+		try_files {path} /index.html
+		file_server
+	}
+}
+
+http://127.0.0.1:8080 {
+	bind 127.0.0.1
+	reverse_proxy /api/health backend:{$PORT:3000}
+}

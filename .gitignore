@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 环境变量（绝不上传）
+.env
+.env.*
+!.env.example
+
+# 数据库文件（本地数据）
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+
+# 缓存
+.npm-cache/
+.checks/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# 本地文档
+docs/

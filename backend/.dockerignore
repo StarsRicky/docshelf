@@ -1,0 +1,6 @@
+**
+!src/
+!src/**
+!package*.json
+!tsconfig*.json
+src/**/*.test.ts
