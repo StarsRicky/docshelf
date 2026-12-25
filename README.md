@@ -2,7 +2,7 @@
 
 # 📚 书简小窝
 
-### `DOCSHELF · A COZY HOME FOR YOUR NOTES`
+### `A COZY HOME FOR YOUR NOTES`
 
 一个可爱、安静、专属于你的 Markdown 笔记小窝。  
 写下灵感，整理知识，把散落的文字慢慢收藏起来。
